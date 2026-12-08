@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+:root{
+    /* Primary */
+    --orange500: hsl(25, 97%, 53%);
+
+    /* Neutral */
+    --white: hsl(0, 100%, 100%);
+    --grey500: hsl(217, 12%, 63%);
+    --grey900: hsla(213, 19%, 18%, 1);
+    --grey950: hsla(216, 12%, 8%, 1);
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background : var(--grey950);
+}
+
+main{
+    padding: 2rem;
+    background: linear-gradient(to top,
+        rgba(37, 45, 55, 0.3) 22%,
+        rgba(37, 45, 55, 0.5) 44%,
+        rgba(37, 45, 55, 0.8) 66%,
+        rgba(37, 45, 55, 1)
+    ) ;
+    border-radius: 1rem;
+    max-width: 30rem;
+    margin: 0 1rem;
+}
+
+.rating-box{
+    display: flex;
+    flex-direction: column;
+    transition: 1.5s ease;
+}
+
+.star-icon {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background: rgba(66, 68, 90, 0.7);
+    margin-bottom: 2rem;
+}
+
+.rating-box h1{
+    margin-bottom: 1rem;
+    font-weight: 700;
+    color: white;
+}
+
+.description{
+    margin-bottom: 2rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color : var(--grey500);
+}
+
+.rate-list{
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.rate-btn{
+    flex: 1 1 3rem;
+    max-width: 3rem;
+    display:px flex;
+    color: var(--grey500);
+    background: rgba(66, 68, 90, 0.7);
+    border : none;
+    border-radius: 50%;
+    min-height: 3rem;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+    transition: 150ms ease;
+    
+}
+
+.rate-btn:hover, .rate-btn:focus, .submit-btn:hover, .submit-btn:focus{
+    background-color: var(--orange500);
+    cursor: pointer;
+    transform: scale(1.09);
+}
+
+.rate-btn:active, .submit-btn:active{
+    background-color: white;
+}
+
+.submit-btn{
+    min-width: 100%;
+    padding: 1rem;
+    background-color: var(--orange500);
+    font-size: 1.05rem;
+    color: #000;
+    border-radius: 3rem;
+    border: none;
+}
+
+.thank-you-box{
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    transition: 1.3s ease;
+}
+
+.thanks-icon{
+    margin-bottom: 2rem;
+    height: 9rem;
+}
+
+.thank-you-box div{
+    color: var(--orange500);
+    margin-bottom: 2rem;
+    background-color:
+        rgba(37, 45, 55, 0.8);
+    padding: 1rem;
+    border-radius: 5rem;
+    text-align: center;
+}
+
+.thank-you-box h1{
+    color: white;
+    margin-bottom: 1.3rem;
+}
+
+.thank-you-box p{
+    color: grey;
+    line-height: 1.3;
+    text-align: center;
+}
