@@ -82,7 +82,7 @@ main{
 .rate-btn{
     flex: 1 1 3rem;
     max-width: 3rem;
-    display:px flex;
+    display: flex;
     color: var(--grey500);
     background: rgba(66, 68, 90, 0.7);
     border : none;
